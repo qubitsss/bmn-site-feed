@@ -1,6 +1,8 @@
 <!-- BMN upcoming events: drawn from feed.json in the bmn-site-feed repo. -->
 <style>
-section:has(.bmne) .fe-block{grid-column:2/-2!important}
+section[data-section-id]:has(.bmne) .fe-block{grid-column:2/-2!important}
+/* With no events the whole section is hidden; the page's own intro already tells visitors to follow Instagram. It stays visible in the editor. */
+body:not(.sqs-edit-mode-active) section[data-section-id]:has(.bmne-list:empty){display:none}
 .bmne *{box-sizing:border-box}
 .bmne-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:20px}
 .bmne-card{background:#000;color:#fff;display:flex;flex-direction:column;border-top:4px solid #F5BE1A}
@@ -12,20 +14,18 @@ section:has(.bmne) .fe-block{grid-column:2/-2!important}
 .bmne-flag{align-self:flex-start;background:#F5BE1A;color:#000;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:3px 8px}
 .bmne-btn{margin-top:auto;align-self:flex-start;background:#F5BE1A;color:#000!important;font-weight:700;text-decoration:none!important;padding:12px 22px;border-radius:6px}
 .bmne-credit{font-size:12px;color:#b5b5b5!important}
-.bmne-empty{font-size:17px;line-height:1.5;max-width:60ch}
 </style>
 <div class="bmne">
   <div class="bmne-list" aria-live="polite"></div>
-  <p class="bmne-empty">New events are announced on Instagram first. <a href="https://www.instagram.com/blackmuslimsnow/" target="_blank" rel="noopener">Follow @blackmuslimsnow</a> to hear about the next one.</p>
 </div>
 <script>
 /* BMN events: lists upcoming events from the feed. With no events, or if the
-   feed cannot be read, the "follow us" line above stays. */
+   feed cannot be read, the list stays empty and the section stays hidden. */
 (function () {
   var REPO = "qubitsss/bmn-site-feed";
   var root = document.querySelector(".bmne");
   if (!root || !window.fetch) return;
-  var list = root.querySelector(".bmne-list"), empty = root.querySelector(".bmne-empty");
+  var list = root.querySelector(".bmne-list");
   function el(tag, cls, text) {
     var n = document.createElement(tag);
     if (cls) n.className = cls;
@@ -88,11 +88,10 @@ section:has(.bmne) .fe-block{grid-column:2/-2!important}
           organizer: { "@type": "Organization", name: "Black Muslims Now", url: "https://www.blackmuslimsnow.org" }
         });
       });
-      empty.hidden = true;
       var s = document.createElement("script");
       s.type = "application/ld+json"; s.textContent = JSON.stringify(ld);
       document.head.appendChild(s);
     })
-    .catch(function () { /* keep the "follow us" line */ });
+    .catch(function () { /* leave the list empty */ });
 })();
 </script>

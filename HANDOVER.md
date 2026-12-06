@@ -28,7 +28,7 @@ This is the script for moving the automation from Enoch's accounts to BMN's own.
 - GitHub: free for a public repo.
 
 ## If something breaks
-- **Site shows the "follow us on Instagram" fallback:** `feed.json` could not be read. Check the repo is public and `feed.json` is valid.
+- **Events posted on Instagram are not on the site:** check the latest report in `reports/`, then that `feed.json` lists the event. Check the repo is public and `feed.json` is valid.
 - **An event has no image:** open the repo's Actions tab and look at the latest "Save feed images" run.
 - **No reports arriving:** check the scheduled task still exists and its connectors are still connected.
 - **A wrong item is on the site:** edit `feed.json` on GitHub (pencil icon), delete the item, commit. The site updates within about five minutes.

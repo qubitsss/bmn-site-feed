@@ -5,7 +5,7 @@ Each file here is the full contents of one Code block on blackmuslimsnow.org. To
 | File | Page | Where on the page |
 |---|---|---|
 | `home-advocacy-block.html` | Home (currently the draft at `/home-1`) | Second section: News, timeline, civic power. The script at the end replaces the three News cards with the newest `news` items from `feed.json`. |
-| `events-block.html` | Upcoming Events | Lists `events` from `feed.json`; shows a "follow us on Instagram" line when there are none. |
+| `events-block.html` | Upcoming Events | Lists `events` from `feed.json`. With no events the section hides itself (it stays visible in the editor). |
 | `advocacy-photos-block.html` | Advocacy & Impact | "What showing up looks like" photo section. Static; does not read the feed. |
 
 `var REPO = "qubitsss/bmn-site-feed";` appears once in each script that reads the feed. Change it if the repo moves to another owner.
