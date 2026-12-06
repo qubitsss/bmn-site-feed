@@ -1,0 +1,31 @@
+name: Save feed images
+on:
+  push:
+    branches: [main]
+    paths: [feed.json]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: save-feed-images
+jobs:
+  save:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Download any missing images
+        id: fetch
+        run: python scripts/fetch_images.py
+        continue-on-error: true
+      - name: Commit saved images
+        run: |
+          git config user.name "bmn-feed-bot"
+          git config user.email "bmn-feed-bot@users.noreply.github.com"
+          git add img feed.json
+          git diff --cached --quiet || git commit -m "Save feed images"
+          git push
+      - name: Fail if any image could not be saved
+        if: steps.fetch.outcome == 'failure'
+        run: exit 1
