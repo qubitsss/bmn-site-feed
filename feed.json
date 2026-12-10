@@ -1,8 +1,21 @@
 {
  "version": 1,
- "updated": "2026-12-10T12:51:23Z",
+ "updated": "2026-12-10T18:51:00Z",
  "instagram": "https://www.instagram.com/blackmuslimsnow/",
- "events": [],
+ "events": [
+  {
+   "id": "DgxYxZABqjm",
+   "title": "Running While Black Salon: What's Next After the Election?",
+   "start": "2026-12-17T18:00:00-05:00",
+   "end": "2026-12-17T20:30:00-05:00",
+   "venue": "Ginjan Café",
+   "address": "85 E. 125th St., Harlem",
+   "summary": "A free community dinner and conversation with civic leaders on building Black Muslim political power after the election. Space is limited and registration is required.",
+   "url": "https://bit.ly/BMN-RWB2",
+   "image": "img/DgxYxZABqjm.jpg",
+   "image_src": "https://scontent-lga3-3.cdninstagram.com/v/t51.82787-15/952161737_18105573287377207_7202710639080895576_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA0OTEyNjQ4NzE5NzM5NTE3NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4OC5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=0tJNjJA0BPgQ7kNvwGpN4t6&_nc_oc=Adr9bFLg_hHCbLcKCDTOLdtZGinVtIOcw7UhFDlMd8u_UeNhO6iaYnb68OllRP7B30E&_nc_zt=23&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_gid=TgoEXCFKHc8Pw-79tfLN9w&_nc_ss=70b8c&_nc_ct=FQQlABUKLDwVCBUCJQQAAAA&oh=00_AQWKrGu8LOlBBQn1-YqQCZOeK6dW2SmRDJYtWlSwUJTaVw&oe=6B20CC57"
+  }
+ ],
  "news": [
   {
    "id": "Dfw-17Jlrbu",
