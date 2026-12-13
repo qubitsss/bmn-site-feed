@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-12T18:51:23Z",
+ "updated": "2026-12-13T00:51:22Z",
  "instagram": "https://www.instagram.com/blackmuslimsnow/",
  "events": [
   {
@@ -16,6 +16,19 @@
   }
  ],
  "news": [
+  {
+   "id": "Dg3PiK-lFQG",
+   "date": "2026-12-12",
+   "title": "Milwaukee Islamic Dawah Center attack",
+   "summary": "On December 11, a gunman attacked the Islamic Dawah Center in Milwaukee, killing one person and wounding another. Police called it a targeted attack on the Muslim community, and the suspect died.",
+   "stance": "BMN mourned the person killed, shared a full statement, pointed to a fund for victims and families, and invited its NYC community to the December 17 salon as a space for healing.",
+   "url": "https://www.instagram.com/p/Dg3PiK-lFQG/",
+   "link_label": "Read our statement",
+   "sources": [
+    "https://www.cbsnews.com/news/milwaukee-shooting-islamic-dawa-center-police/",
+    "https://abcnews.com/US/1-dead-1-injured-shooting-islamic-center-milwaukee/story?id=138857329"
+   ]
+  },
   {
    "id": "Dfw-17Jlrbu",
    "date": "2026-11-11",
